@@ -1,4 +1,5 @@
 # OpenPaC BlueMap - Remapped
+[![Modrinth](https://img.shields.io/modrinth/dt/online-uuid-fix?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/openpac-bluemap)
 
 This mod will show land claims from the [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims) mod in the maps from the [BlueMap](https://modrinth.com/mod/bluemap) mod.
 
