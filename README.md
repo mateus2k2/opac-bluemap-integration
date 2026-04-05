@@ -1,4 +1,5 @@
 # OpenPaC BlueMap - Remapped
+[![Modrinth](https://img.shields.io/modrinth/dt/online-uuid-fix?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/openpac-bluemap)
 
 [![Modrinth](https://img.shields.io/modrinth/dt/openpac-bluemap?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/openpac-bluemap)
 
