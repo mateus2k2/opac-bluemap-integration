@@ -1,6 +1,4 @@
 # OpenPaC BlueMap - Remapped
-[![Modrinth](https://img.shields.io/modrinth/dt/online-uuid-fix?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/openpac-bluemap)
-
 [![Modrinth](https://img.shields.io/modrinth/dt/openpac-bluemap?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/openpac-bluemap)
 
 > **Note:** This mod's code was generated with the assistance of AI (Claude by Anthropic). Use it at your own risk and review the code before deploying on a production server.
